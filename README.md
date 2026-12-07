@@ -3,7 +3,7 @@
 
 Code reproducing the experiments from Wasserstein random variables: Statistical analysis for optimal transport
 
-=======
+
 ```
 config.py                         defaults (one dataclass, `make_config(**OVERRIDES)`)
 utils.py                          all shared code (ring, transport, experiments, Bayes, I/O, plots)
