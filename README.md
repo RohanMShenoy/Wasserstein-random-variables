@@ -1,5 +1,5 @@
-# L2-over-Wasserstein
-Code reproducing the experiments from L2 over Wasserstein random variables: Statistical analysis for optimal transport
+# Wasserstein Random Variables
+Code reproducing the experiments from Wasserstein random variables: Statistical analysis for optimal transport
 =======
 ```
 config.py                         defaults (one dataclass, `make_config(**OVERRIDES)`)
