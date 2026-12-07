@@ -1,8 +1,8 @@
 # Wasserstein Random Variables
 
-```
+
 Code reproducing the experiments from Wasserstein random variables: Statistical analysis for optimal transport
-```
+
 =======
 ```
 config.py                         defaults (one dataclass, `make_config(**OVERRIDES)`)
